@@ -1,0 +1,159 @@
+/*
+==================================
+CSS Reset & TYPOGRAHPY
+====================================
+*/
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Oswald", sans-serif;
+}
+
+h1 {
+    margin: 0;
+    color: #b48eae;
+    font-size: 2.5rem;
+    letter-spacing: 0.03rem;
+}
+
+h2 {
+    margin: 0 0 0.2rem;
+    color: #b48eae;
+    font-size: 1.15rem;
+    letter-spacing: 0.03rem;
+}
+
+h3 {
+    margin: 0 0 0.1rem;
+    color: #b48eae;
+    font-size: 1.35rem;
+}
+
+p {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+    font-family: "Aleo", serif;
+    letter-spacing: 0.03rem;
+}
+
+/*
+==================================
+Main & Body
+====================================
+*/
+
+body {
+    margin: 0;
+    background-color: #54494b;
+    color: #54494b;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+main {
+    padding: 0.75rem;
+}
+
+
+/*
+==================================
+Trading Card 
+====================================
+*/
+
+.trading-card {
+    width: 23rem;
+    max-width: 100%;
+    margin: 1rem auto;
+    padding: 1rem;
+    /* BORDER COLOR */
+    border: 0.25rem solid #7796cb;
+    background-color: #f1e3d3;
+    /* Box Shadow goes here */
+    box-shadow: 0.4rem 0.4rem 0 #080808;
+    font-size: 0.875rem;
+    line-height: 1.35;
+}
+
+.card-header {
+    margin-bottom: 0.6rem;
+    text-align: center;
+}
+
+.creature-type {
+    margin: 0 0 0.25rem;
+    color: #b48eae;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.12rem;
+    text-transform: uppercase;
+}
+
+.creature-figure {
+    margin: 0 0 0.65rem;
+    border: 0.2rem solid #54494b;
+    background-color: #54494b;
+}
+
+.creature-figure img {
+    display: block;
+    width: 100%;
+    object-fit: contain;
+}
+
+.creature-figure figcaption {
+    padding: 0.2rem;
+    color: #7796cb;
+    font-size: 0.8rem;
+    text-align: center;
+}
+
+.creature-description,
+.creature-stats,
+.special-ability,
+.creature-ability {
+    margin-bottom: 0.55rem;
+}
+
+.creature-stats {
+    padding: 0.45rem 0.65rem;
+    border-left: 0.3rem solid #7796cb;
+    background-color: #d3c6b8;
+}
+
+.creature-stats p {
+    margin-bottom: 0.05rem;
+}
+
+.creature-stats p:last-child {
+    margin-bottom: 0;
+}
+
+.special-ability {
+    padding: 0.45rem 0.65rem;
+    border: 0.15rem solid #7796cb;
+    background-color: #d3c6b8;
+}
+
+.special-ability p {
+    margin-bottom: 0;
+}
+
+.card-footer {
+    padding-top: 0.45rem;
+    border-top: 0.15rem solid #7796cb;
+    color: #7796cb;
+    font-style: italic;
+    text-align: center;
+}
+
+.card-footer p {
+    margin-bottom: 0;
+}
